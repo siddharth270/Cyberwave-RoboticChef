@@ -1,0 +1,10 @@
+env/
+env3312/
+outputs/
+data/
+*.safetensors
+*.dylib
+*.so
+*.pyc
+__pycache__/
+.DS_Store

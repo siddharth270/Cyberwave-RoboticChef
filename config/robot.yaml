@@ -1,0 +1,69 @@
+# ─── Cyberwave Connection ───
+cyberwave:
+  api_key: "cw_bd727f1c01cef809cdfa6bb15c7f560d2c6376456dc5e0e5e083d9d1e471fc66"
+  twin_type: "the-robot-studio/so101"
+  twin_id: "b6f86099-3a43-4ece-b374-3ab4870aa300"
+  environment_id: "ecd49837-a13f-45d3-aa2c-53b880d6dc22"
+  camera_twin_id: "0ae41b84-5df0-48ca-97cc-aa28fd29cdd6"
+
+# ─── Joint Configuration ───
+# Joint limits in degrees — derived from SO-101 Feetech STS3215 servos
+# These are SAFE limits, not absolute mechanical limits. Tune after testing.
+joints:
+  shoulder_pan:
+    id: 1
+    min: -90.0
+    max: 90.0
+    home: 0.0
+    max_speed: 60.0   # degrees/sec
+  shoulder_lift:
+    id: 2
+    min: -90.0
+    max: 90.0
+    home: 0.0
+    max_speed: 60.0
+  elbow_flex:
+    id: 3
+    min: -90.0
+    max: 90.0
+    home: 0.0
+    max_speed: 60.0
+  wrist_flex:
+    id: 4
+    min: -90.0
+    max: 90.0
+    home: 0.0
+    max_speed: 60.0
+  wrist_roll:
+    id: 5
+    min: -90.0
+    max: 90.0
+    home: 0.0
+    max_speed: 60.0
+  gripper:
+    id: 6
+    min: -30.0
+    max: 60.0
+    home: 0.0
+    max_speed: 90.0
+
+# ─── Motion Defaults ───
+motion:
+  default_speed: 0.5          # 0.0–1.0 normalized
+  interpolation_steps: 20     # steps between waypoints
+  step_delay: 0.05            # seconds between interpolation steps
+  settle_time: 0.3            # seconds to wait after reaching target
+
+# ─── Gripper ───
+gripper:
+  open_angle: 50.0            # degrees — fully open
+  closed_angle: -10.0         # degrees — fully closed (adjust for grip force)
+  soft_grip_angle: 5.0        # degrees — gentle grip for bread/lettuce
+  grip_settle_time: 0.5       # seconds to wait after grip action
+
+# ─── Safety ───
+safety:
+  table_z_limit: -45.0        # shoulder_lift lower limit to avoid table collision
+  max_joint_delta: 15.0       # max degrees per single step (prevents jumps)
+  enable_bounds_check: true
+  enable_emergency_stop: true

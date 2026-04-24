@@ -1,0 +1,49 @@
+# ─── SmolVLA Training Config ───
+# Fine-tuning SmolVLA on sandwich-making demonstrations
+
+model:
+  base: "lerobot/smolvla_base"          # Pre-trained on SO100/SO101 community data
+  repo_id: "sidmehta927/smolvla-sandwich-bot"  # Your fine-tuned model
+
+# ─── Dataset ───
+dataset:
+  repo_id: "sidmehta927/sandwich-bot-demos"  # Your HuggingFace dataset
+  local_dir: "data/processed"
+  fps: 30
+  image_size: [480, 640]               # H x W — match your camera
+  camera_names: ["image"]              # Single wrist camera
+  state_dim: 6                         # 6 joints (shoulder_pan → gripper)
+  action_dim: 6                        # 6 joint targets
+
+# ─── Training ───
+training:
+  batch_size: 8                        # Start small, increase if GPU allows
+  steps: 20000                         # 20k steps for ~50 episodes
+  learning_rate: 1.0e-4
+  device: "cuda"                       # or "mps" for Mac
+  wandb_enabled: true
+  wandb_project: "sandwich-bot"
+  save_freq: 5000
+
+# ─── Inference ───
+inference:
+  device: "mps"                        # Mac M-series GPU
+  control_freq_hz: 10                  # 10Hz control loop (safe for SO-101)
+  action_chunk_size: 10                # Predict 10 future actions per step
+
+# ─── Robot ───
+robot:
+  joint_names:
+    - shoulder_pan
+    - shoulder_lift
+    - elbow_flex
+    - wrist_flex
+    - wrist_roll
+    - gripper
+  
+# ─── Task Instructions ───
+# Language instructions used during recording and inference
+tasks:
+  pick_place_bread: "Pick up the bread and place it on the assembly area"
+  pick_place_cheese: "Pick up the cheese and place it on the bread"
+  full_sandwich: "Make a sandwich with bread, cheese, and bread on top"

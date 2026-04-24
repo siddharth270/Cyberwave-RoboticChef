@@ -1,0 +1,17 @@
+# Core
+cyberwave
+pyyaml
+numpy
+
+# Vision (Phase 2)
+# ultralytics>=8.0.0
+# opencv-python>=4.8.0
+
+# Imitation Learning (Phase 3)
+# lerobot>=0.1.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Utilities
+rich          # Pretty console output
+click          # CLI arguments

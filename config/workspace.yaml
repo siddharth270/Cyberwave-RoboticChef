@@ -1,0 +1,79 @@
+positions:
+  home:
+    shoulder_pan: 0.0
+    shoulder_lift: 0.0
+    elbow_flex: 0.0
+    wrist_flex: 0.0
+    wrist_roll: 0.0
+  bread:
+    above:
+      shoulder_pan: 5.063553337727138
+      shoulder_lift: 7.099808826967785
+      elbow_flex: -30.47345066857261
+      wrist_flex: 102.8574041669583
+      wrist_roll: -0.7446997155275793
+    grasp:
+      shoulder_pan: 5.160001972731486
+      shoulder_lift: 7.099808826967785
+      elbow_flex: -15.891598915989153
+      wrist_flex: 97.23341965889735
+      wrist_roll: -0.6570879842890295
+  assembly:
+    above:
+      shoulder_pan: 55.12039490497264
+      shoulder_lift: 37.553076877232066
+      elbow_flex: -47.58748027040709
+      wrist_flex: 64.19251067403934
+      wrist_roll: 18.529881156950815
+    place:
+      shoulder_pan: 60.32862119520627
+      shoulder_lift: 64.88064292820238
+      elbow_flex: -65.31272521516424
+      wrist_flex: 63.66526212640863
+      wrist_roll: 18.179434231996666
+  cheese:
+    above:
+      shoulder_pan: 34.866181554064056
+      shoulder_lift: 62.0228582431336
+      elbow_flex: -84.2604008457667
+      wrist_flex: 100.30903618674321
+      wrist_roll: 16.60242306970298
+    grasp:
+      shoulder_pan: 34.866181554064056
+      shoulder_lift: 70.68551806974835
+      elbow_flex: -84.52235027844785
+      wrist_flex: 100.22116142880475
+      wrist_roll: 16.60242306970298
+  lettuce:
+    above:
+      shoulder_pan: 50.58730905976929
+      shoulder_lift: 4.867164541757793
+      elbow_flex: 18.947675630602465
+      wrist_flex: 56.98678052308626
+      wrist_roll: 12.134224776537504
+    grasp:
+      shoulder_pan: 50.490860424764975
+      shoulder_lift: 12.100932025838155
+      elbow_flex: 15.891598915989166
+      wrist_flex: 60.58964559856282
+      wrist_roll: 9.330649376904285
+  tomato:
+    above:
+      shoulder_pan: 93.31405436668595
+      shoulder_lift: -0.044652885704212636
+      elbow_flex: 21.479853479853485
+      wrist_flex: 65.59850680105458
+      wrist_roll: 28.16717159319
+    grasp:
+      shoulder_pan: 93.60340027169893
+      shoulder_lift: -0.1339586571126075
+      elbow_flex: 27.068108043717793
+      wrist_flex: 59.18364947154756
+      wrist_roll: 28.07955986195143
+recipe:
+  - bread_bottom
+  - cheese
+  - bread_top
+bounds:
+  pan_min: -90.0
+  pan_max: 90.0
