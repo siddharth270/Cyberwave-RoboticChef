@@ -1,5 +1,7 @@
 # 🥪 Sandwich Bot — Autonomous Sandwich Making with SO-101 & SmolVLA
 
+[![Cyberwave Physical AI](https://raw.githubusercontent.com/cyberwave-os/.github/main/assets/brand/cyberwave-physical-ai-badge.svg)](https://cyberwave.com)
+
 An autonomous sandwich-making robot powered by the SO-101 robotic arm, Cyberwave platform, and SmolVLA (Vision-Language-Action) imitation learning.
 
 **Give it a voice command → it makes you a sandwich.**
